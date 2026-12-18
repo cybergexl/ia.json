@@ -145,6 +145,12 @@
     "model_name": "deepseek/deepseek-v4.1-flash",
     "type_modele": "text"
   },
+  "gexl-documents-v2": {
+    "input_cost_per_token": 0.032e-06,
+    "output_cost_per_token": 0.288e-06,
+    "model_name": "deepseek/deepseek-v4.1-flash",
+    "type_modele": "text"
+  },
   "iA-du-mois": {
     "input_cost_per_token": 0.03e-06,
     "output_cost_per_token": 0.5e-06,
